@@ -12,8 +12,8 @@ if not token:
     raise RuntimeError("Falta FOOTBALL_DATA_TOKEN en GitHub Secrets")
 
 today = datetime.now(timezone.utc).date()
-date_from = (today - timedelta(days=7)).isoformat()
-date_to = (today + timedelta(days=14)).isoformat()
+date_from = today.isoformat()
+date_to = (today + timedelta(days=9)).isoformat()
 
 url = (
     "https://api.football-data.org/v4/matches"
