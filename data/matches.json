@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:34:14.883038+00:00",
+  "updatedAt": "2026-12-18T06:35:18.908240+00:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -20,7 +20,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558482,
@@ -29,7 +29,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 470,
         "name": "Frosinone Calcio",
@@ -88,7 +88,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 1912,
         "name": "Telstar 1963",
@@ -147,7 +147,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
@@ -197,7 +197,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558486,
@@ -206,7 +206,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 5890,
         "name": "US Lecce",
@@ -305,6 +305,65 @@
         "flag": "https://crests.football-data.org/770.svg"
       },
       "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 16,
+        "winner": null
+      },
+      "id": 560695,
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-18T00:20:29Z",
+      "homeTeam": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "awayTeam": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "shortName": "Newcastle",
+        "tla": "NEW",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
         "id": 2016,
         "name": "Championship",
         "code": "ELC",
@@ -338,65 +397,6 @@
         "shortName": "Preston NE",
         "tla": "PNE",
         "crest": "https://crests.football-data.org/1081.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 15,
-        "winner": null
-      },
-      "id": 560695,
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "TIMED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
-      "homeTeam": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "awayTeam": {
-        "id": 67,
-        "name": "Newcastle United FC",
-        "shortName": "Newcastle",
-        "tla": "NEW",
-        "crest": "https://crests.football-data.org/67.png"
       },
       "score": {
         "winner": null,
@@ -678,7 +678,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 559,
         "name": "Sevilla FC",
@@ -728,7 +728,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558480,
@@ -737,7 +737,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 471,
         "name": "US Sassuolo Calcio",
@@ -796,7 +796,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 15,
         "name": "1. FSV Mainz 05",
@@ -855,7 +855,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 719,
         "name": "SV 07 Elversberg",
@@ -914,7 +914,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 16,
         "name": "FC Augsburg",
@@ -973,7 +973,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 3,
         "name": "Bayer 04 Leverkusen",
@@ -987,65 +987,6 @@
         "shortName": "Frankfurt",
         "tla": "SGE",
         "crest": "https://crests.football-data.org/19.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2016,
-        "name": "Championship",
-        "code": "ELC",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/ELC.png"
-      },
-      "season": {
-        "id": 2509,
-        "startDate": "2026-08-14",
-        "endDate": "2027-05-01",
-        "currentMatchday": 22,
-        "winner": null
-      },
-      "id": 562013,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 22,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-15T13:15:19Z",
-      "homeTeam": {
-        "id": 343,
-        "name": "Middlesbrough FC",
-        "shortName": "Middlesbrough",
-        "tla": "MID",
-        "crest": "https://crests.football-data.org/343.png"
-      },
-      "awayTeam": {
-        "id": 325,
-        "name": "Portsmouth FC",
-        "shortName": "Portsmouth",
-        "tla": "POR",
-        "crest": "https://crests.football-data.org/325.png"
       },
       "score": {
         "winner": null,
@@ -1262,7 +1203,7 @@
         "currentMatchday": 22,
         "winner": null
       },
-      "id": 562018,
+      "id": 562013,
       "utcDate": "2026-12-19T15:00:00Z",
       "status": "SCHEDULED",
       "matchday": 22,
@@ -1270,77 +1211,18 @@
       "group": null,
       "lastUpdated": "2026-12-15T13:15:19Z",
       "homeTeam": {
-        "id": 342,
-        "name": "Derby County FC",
-        "shortName": "Derby County",
-        "tla": "DER",
-        "crest": "https://crests.football-data.org/342.png"
+        "id": 343,
+        "name": "Middlesbrough FC",
+        "shortName": "Middlesbrough",
+        "tla": "MID",
+        "crest": "https://crests.football-data.org/343.png"
       },
       "awayTeam": {
-        "id": 1126,
-        "name": "Lincoln City FC",
-        "shortName": "Lincoln City",
-        "tla": "LIN",
-        "crest": "https://crests.football-data.org/1126.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 15,
-        "winner": null
-      },
-      "id": 560698,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
-      "homeTeam": {
-        "id": 1044,
-        "name": "AFC Bournemouth",
-        "shortName": "Bournemouth",
-        "tla": "BOU",
-        "crest": "https://crests.football-data.org/bournemouth.png"
-      },
-      "awayTeam": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
+        "id": 325,
+        "name": "Portsmouth FC",
+        "shortName": "Portsmouth",
+        "tla": "POR",
+        "crest": "https://crests.football-data.org/325.png"
       },
       "score": {
         "winner": null,
@@ -1436,7 +1318,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560696,
@@ -1445,7 +1327,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 65,
         "name": "Manchester City FC",
@@ -1495,7 +1377,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560692,
@@ -1504,7 +1386,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 341,
         "name": "Leeds United FC",
@@ -1518,6 +1400,124 @@
         "shortName": "Fulham",
         "tla": "FUL",
         "crest": "https://crests.football-data.org/63.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "season": {
+        "id": 2509,
+        "startDate": "2026-08-14",
+        "endDate": "2027-05-01",
+        "currentMatchday": 22,
+        "winner": null
+      },
+      "id": 562018,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 22,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-15T13:15:19Z",
+      "homeTeam": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "awayTeam": {
+        "id": 1126,
+        "name": "Lincoln City FC",
+        "shortName": "Lincoln City",
+        "tla": "LIN",
+        "crest": "https://crests.football-data.org/1126.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 16,
+        "winner": null
+      },
+      "id": 560698,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-18T00:20:29Z",
+      "homeTeam": {
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "awayTeam": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
       },
       "score": {
         "winner": null,
@@ -1563,7 +1563,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 95,
         "name": "Valencia CF",
@@ -1622,7 +1622,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 670,
         "name": "SBV Excelsior",
@@ -1672,7 +1672,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558479,
@@ -1681,7 +1681,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 98,
         "name": "AC Milan",
@@ -1740,7 +1740,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 79,
         "name": "CA Osasuna",
@@ -1754,6 +1754,65 @@
         "shortName": "Villarreal",
         "tla": "VIL",
         "crest": "https://crests.football-data.org/94.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 16,
+        "winner": null
+      },
+      "id": 560700,
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-18T00:20:29Z",
+      "homeTeam": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "awayTeam": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
       },
       "score": {
         "winner": null,
@@ -1799,7 +1858,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 721,
         "name": "RB Leipzig",
@@ -1813,65 +1872,6 @@
         "shortName": "Dortmund",
         "tla": "BVB",
         "crest": "https://crests.football-data.org/4.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 15,
-        "winner": null
-      },
-      "id": 560700,
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
-      "homeTeam": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "awayTeam": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
       },
       "score": {
         "winner": null,
@@ -1917,7 +1917,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 1920,
         "name": "Fortuna Sittard",
@@ -1967,7 +1967,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567388,
@@ -1976,7 +1976,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 7822,
         "name": "FC Alverca",
@@ -2026,7 +2026,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558481,
@@ -2035,7 +2035,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 100,
         "name": "AS Roma",
@@ -2094,7 +2094,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 676,
         "name": "FC Utrecht",
@@ -2153,7 +2153,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 81,
         "name": "FC Barcelona",
@@ -2203,7 +2203,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567391,
@@ -2212,7 +2212,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 712,
         "name": "FC Arouca",
@@ -2271,7 +2271,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 1915,
         "name": "NEC",
@@ -2321,7 +2321,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558484,
@@ -2330,7 +2330,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 99,
         "name": "ACF Fiorentina",
@@ -2389,7 +2389,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 87,
         "name": "Rayo Vallecano de Madrid",
@@ -2448,7 +2448,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 675,
         "name": "Feyenoord Rotterdam",
@@ -2507,7 +2507,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 1909,
         "name": "SC Cambuur-Leeuwarden",
@@ -2521,65 +2521,6 @@
         "shortName": "Groningen",
         "tla": "GRO",
         "crest": "https://crests.football-data.org/677.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 15,
-        "winner": null
-      },
-      "id": 560693,
-      "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
-      "homeTeam": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "shortName": "Brighton Hove",
-        "tla": "BHA",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "awayTeam": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
       },
       "score": {
         "winner": null,
@@ -2616,7 +2557,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558488,
@@ -2625,7 +2566,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 454,
         "name": "Venezia FC",
@@ -2675,7 +2616,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560697,
@@ -2684,7 +2625,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -2734,7 +2675,66 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
+        "winner": null
+      },
+      "id": 560693,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-18T00:20:29Z",
+      "homeTeam": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "shortName": "Brighton Hove",
+        "tla": "BHA",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "awayTeam": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560694,
@@ -2743,7 +2743,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -2793,7 +2793,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558487,
@@ -2802,7 +2802,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 586,
         "name": "Torino FC",
@@ -2861,7 +2861,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 17,
         "name": "SC Freiburg",
@@ -2920,7 +2920,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 558,
         "name": "RC Celta de Vigo",
@@ -2970,7 +2970,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567390,
@@ -2979,7 +2979,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 5529,
         "name": "CD Nacional",
@@ -3038,7 +3038,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 718,
         "name": "Go Ahead Eagles",
@@ -3088,7 +3088,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560699,
@@ -3097,7 +3097,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 57,
         "name": "Arsenal FC",
@@ -3156,7 +3156,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 28,
         "name": "1. FC Union Berlin",
@@ -3206,7 +3206,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558485,
@@ -3215,7 +3215,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 107,
         "name": "Genoa CFC",
@@ -3274,7 +3274,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 263,
         "name": "Deportivo Alavés",
@@ -3333,7 +3333,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 82,
         "name": "Getafe CF",
@@ -3383,7 +3383,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567386,
@@ -3392,7 +3392,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 9136,
         "name": "CF Estrela da Amadora",
@@ -3451,7 +3451,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 6,
         "name": "FC Schalke 04",
@@ -3510,7 +3510,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:26Z",
+      "lastUpdated": "2026-12-18T00:20:28Z",
       "homeTeam": {
         "id": 674,
         "name": "PSV",
@@ -3560,7 +3560,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 558483,
@@ -3569,7 +3569,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 102,
         "name": "Atalanta BC",
@@ -3628,7 +3628,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -3678,7 +3678,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567389,
@@ -3687,7 +3687,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 5530,
         "name": "CD Santa Clara",
@@ -3737,7 +3737,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567383,
@@ -3746,7 +3746,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 496,
         "name": "Rio Ave FC",
@@ -3796,7 +3796,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560701,
@@ -3805,7 +3805,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 61,
         "name": "Chelsea FC",
@@ -3864,7 +3864,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 77,
         "name": "Athletic Club",
@@ -3914,7 +3914,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567387,
@@ -3923,7 +3923,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 5531,
         "name": "FC Famalicão",
@@ -3973,7 +3973,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567384,
@@ -3982,7 +3982,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 5613,
         "name": "Sporting Clube de Braga",
@@ -4032,7 +4032,7 @@
         "id": 2526,
         "startDate": "2026-08-08",
         "endDate": "2027-05-16",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "id": 567385,
@@ -4041,7 +4041,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 498,
         "name": "Sporting Clube de Portugal",
@@ -4209,7 +4209,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560702,
@@ -4218,7 +4218,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -4232,124 +4232,6 @@
         "shortName": "Leeds United",
         "tla": "LEE",
         "crest": "https://crests.football-data.org/341.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 15,
-        "winner": null
-      },
-      "id": 560705,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
-      "homeTeam": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "awayTeam": {
-        "id": 71,
-        "name": "Sunderland AFC",
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2016,
-        "name": "Championship",
-        "code": "ELC",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/ELC.png"
-      },
-      "season": {
-        "id": 2509,
-        "startDate": "2026-08-14",
-        "endDate": "2027-05-01",
-        "currentMatchday": 22,
-        "winner": null
-      },
-      "id": 562033,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 23,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-15T13:15:19Z",
-      "homeTeam": {
-        "id": 715,
-        "name": "Cardiff City FC",
-        "shortName": "Cardiff",
-        "tla": "CAR",
-        "crest": "https://crests.football-data.org/715.png"
-      },
-      "awayTeam": {
-        "id": 384,
-        "name": "Millwall FC",
-        "shortName": "Millwall",
-        "tla": "MIL",
-        "crest": "https://crests.football-data.org/384.png"
       },
       "score": {
         "winner": null,
@@ -4445,7 +4327,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560708,
@@ -4454,7 +4336,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 63,
         "name": "Fulham FC",
@@ -4671,39 +4553,39 @@
         "flag": "https://crests.football-data.org/770.svg"
       },
       "competition": {
-        "id": 2016,
-        "name": "Championship",
-        "code": "ELC",
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
         "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/ELC.png"
+        "emblem": "https://crests.football-data.org/PL.png"
       },
       "season": {
-        "id": 2509,
-        "startDate": "2026-08-14",
-        "endDate": "2027-05-01",
-        "currentMatchday": 22,
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 16,
         "winner": null
       },
-      "id": 562028,
+      "id": 560705,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 23,
+      "status": "TIMED",
+      "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-15T13:15:19Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
-        "id": 59,
-        "name": "Blackburn Rovers FC",
-        "shortName": "Blackburn",
-        "tla": "BLA",
-        "crest": "https://crests.football-data.org/59.png"
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
       },
       "awayTeam": {
-        "id": 332,
-        "name": "Birmingham City FC",
-        "shortName": "Birmingham",
-        "tla": "BIR",
-        "crest": "https://crests.football-data.org/332.png"
+        "id": 71,
+        "name": "Sunderland AFC",
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
       },
       "score": {
         "winner": null,
@@ -4730,39 +4612,39 @@
         "flag": "https://crests.football-data.org/770.svg"
       },
       "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
         "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
+        "emblem": "https://crests.football-data.org/ELC.png"
       },
       "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "id": 2509,
+        "startDate": "2026-08-14",
+        "endDate": "2027-05-01",
+        "currentMatchday": 22,
         "winner": null
       },
-      "id": 560711,
+      "id": 562033,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
+      "status": "SCHEDULED",
+      "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-15T13:15:19Z",
       "homeTeam": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
+        "id": 715,
+        "name": "Cardiff City FC",
+        "shortName": "Cardiff",
+        "tla": "CAR",
+        "crest": "https://crests.football-data.org/715.png"
       },
       "awayTeam": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
+        "id": 384,
+        "name": "Millwall FC",
+        "shortName": "Millwall",
+        "tla": "MIL",
+        "crest": "https://crests.football-data.org/384.png"
       },
       "score": {
         "winner": null,
@@ -4917,7 +4799,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560709,
@@ -4926,7 +4808,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -5084,6 +4966,65 @@
         "flag": "https://crests.football-data.org/770.svg"
       },
       "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "season": {
+        "id": 2509,
+        "startDate": "2026-08-14",
+        "endDate": "2027-05-01",
+        "currentMatchday": 22,
+        "winner": null
+      },
+      "id": 562028,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 23,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-15T13:15:19Z",
+      "homeTeam": {
+        "id": 59,
+        "name": "Blackburn Rovers FC",
+        "shortName": "Blackburn",
+        "tla": "BLA",
+        "crest": "https://crests.football-data.org/59.png"
+      },
+      "awayTeam": {
+        "id": 332,
+        "name": "Birmingham City FC",
+        "shortName": "Birmingham",
+        "tla": "BIR",
+        "crest": "https://crests.football-data.org/332.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
         "id": 2021,
         "name": "Premier League",
         "code": "PL",
@@ -5094,7 +5035,66 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
+        "winner": null
+      },
+      "id": 560711,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-18T00:20:29Z",
+      "homeTeam": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "awayTeam": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560710,
@@ -5103,7 +5103,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -5153,7 +5153,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "id": 560707,
@@ -5162,7 +5162,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-17T00:20:27Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 67,
         "name": "Newcastle United FC",
