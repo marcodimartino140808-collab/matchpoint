@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:42:39.584444+00:00",
+  "updatedAt": "2026-12-28T18:35:31.618587+00:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -25,11 +25,11 @@
       },
       "id": 567399,
       "utcDate": "2026-12-28T18:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-28T00:20:29Z",
+      "lastUpdated": "2026-12-28T18:35:00Z",
       "homeTeam": {
         "id": 5575,
         "name": "CS Marítimo",
@@ -45,11 +45,11 @@
         "crest": "https://crests.football-data.org/5613.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -59,7 +59,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 242513,
+          "name": "Miguel Fonseca",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ]
     },
     {
       "area": {
@@ -118,7 +125,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 220577,
+          "name": "João Gonçalves",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ]
     },
     {
       "area": {
